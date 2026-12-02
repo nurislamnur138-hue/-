@@ -1,8 +1,9 @@
+
 {
   "name": "Kamardah Digital",
   "short_name": "Kamardah",
-  "start_url": "/index.html",
+  "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#1f3f3",
+  "background_color": "#f1f5f3",
   "theme_color": "#145c43"
 }
